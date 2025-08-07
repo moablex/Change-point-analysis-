@@ -55,3 +55,5 @@ build/
 *.pid
 *.env
 .env
+
+package-lock.json
